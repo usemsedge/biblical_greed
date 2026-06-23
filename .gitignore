@@ -1,0 +1,3 @@
+# Originals are stored as split parts on GitHub; reassemble with ./reassemble_large_files.sh
+il2cpp_dump/script.json
+il2cpp_dump/il2cpp.h
