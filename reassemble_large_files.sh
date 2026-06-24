@@ -16,3 +16,5 @@ reassemble() {
 
 reassemble "$ROOT/il2cpp_dump/script.json.parts" "$ROOT/il2cpp_dump/script.json"
 reassemble "$ROOT/il2cpp_dump/il2cpp.h.parts" "$ROOT/il2cpp_dump/il2cpp.h"
+reassemble "$ROOT/Polytopia.app.zip.parts" "$ROOT/Polytopia.app.zip"
+echo "To extract: unzip -q Polytopia.app.zip"

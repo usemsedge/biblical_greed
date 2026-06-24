@@ -18,3 +18,5 @@ split_file() {
 
 split_file "$ROOT/il2cpp_dump/script.json"
 split_file "$ROOT/il2cpp_dump/il2cpp.h"
+# zip Polytopia.app first: ditto -c -k --sequesterRsrc --keepParent /path/to/Polytopia.app Polytopia.app.zip
+# split_file "$ROOT/Polytopia.app.zip"
